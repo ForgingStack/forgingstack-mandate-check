@@ -75,3 +75,9 @@ the check was performed. An idempotent replay (same
 - `agent-card.json` — A2A-style discovery card
 - `server.json` — MCP Registry metadata (draft until PyPI publish)
 - `pyproject.toml` — package metadata for the MCP client
+
+## Glama listing
+
+[![ForgingStack Mandate Check MCP server](https://glama.ai/mcp/servers/ForgingStack/forgingstack-mandate-check/badges/score.svg)](https://glama.ai/mcp/servers/ForgingStack/forgingstack-mandate-check)
+
+Browse the server's tools and quality score on Glama, and test it online using the [MCP Inspector](https://glama.ai/mcp/inspector).
